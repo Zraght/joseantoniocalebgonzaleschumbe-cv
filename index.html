@@ -610,6 +610,30 @@
             🔗 <a href="https://github.com/Zraght/expense_analyzer" target="_blank" rel="noopener noreferrer">View GitHub Repository</a>
           </p>
         </li>
+
+        <li class="project-item">
+          <p><strong>2026 – Completed</strong></p>
+ 
+          <p>
+            <strong>Enterprise Batch Reconciliation &amp; Audit Engine</strong> (Backend REST Service)<br>
+            <span class="tech-stack">Java 21 • Spring Boot 3.4 • SQL Server 2022 • Flyway • JPA / JDBC • JUnit 5 • Testcontainers • Git</span>
+          </p>
+ 
+          <p>
+            Asynchronous batch reconciliation and audit REST engine built under a clean Hexagonal Architecture (Ports &amp; Adapters) to match external payment gateway settlements (CSV/JSON) against an internal SQL Server ledger. Engineered for financial precision, concurrency safety, and crash recovery.
+          </p>
+ 
+          <ul>
+            <li><strong>Streaming ingestion &amp; precision:</strong> processes files in bounded chunks with on-the-fly SHA-256 deduplication; enforces exact <code>BigDecimal</code> / <code>DECIMAL(19,4)</code> arithmetic (rejecting >4 decimals) and UTC timezone pinning across JPA and JDBC.</li>
+            <li><strong>Cross-batch scope &amp; auditing:</strong> handles configurable settlement lags (T+1), deferred entries, late bookings, and historical anomaly rules (30-second cross-source temporal duplicates, corporate thresholds, off-hours activity).</li>
+            <li><strong>Concurrency &amp; security:</strong> uses optimistic fencing tokens (<code>attempt_no</code>), bounded purge transactions, heartbeat crash recovery, RFC-7807 error responses, and a constant-time deny-by-default <code>X-API-Key</code> filter.</li>
+            <li><strong>Testing &amp; migrations:</strong> 9 versioned Flyway migrations (<code>V1</code>–<code>V9</code>) and 244 automated tests (209 unit/web-slice tests + 35 integration tests against live SQL Server 2022 via Testcontainers).</li>
+          </ul>
+ 
+          <p>
+            🔗 <a href="https://github.com/Zraght/enterprise-batch-reconciliation" target="_blank" rel="noopener noreferrer">View GitHub Repository</a>
+          </p>
+        </li>
       </ul>
  
       <h3>✍️ Published Work</h3>
@@ -655,6 +679,30 @@
  
           <p>
             🔗 <a href="https://github.com/Zraght/expense_analyzer" target="_blank" rel="noopener noreferrer">Ver Repositorio en GitHub</a>
+          </p>
+        </li>
+
+        <li class="project-item">
+          <p><strong>2026 – Completado</strong></p>
+ 
+          <p>
+            <strong>Enterprise Batch Reconciliation &amp; Audit Engine</strong> (Servicio Backend REST)<br>
+            <span class="tech-stack">Java 21 • Spring Boot 3.4 • SQL Server 2022 • Flyway • JPA / JDBC • JUnit 5 • Testcontainers • Git</span>
+          </p>
+ 
+          <p>
+            Motor REST asíncrono de conciliación y auditoría por lotes diseñado bajo Arquitectura Hexagonal pura (Puertos y Adaptadores) para cruzar liquidaciones de pasarelas de pago (CSV/JSON) contra un libro mayor interno en SQL Server. Construido con enfoque en precisión financiera, control de concurrencia y recuperación ante fallos.
+          </p>
+ 
+          <ul>
+            <li><strong>Ingesta en streaming y precisión:</strong> procesa archivos en bloques acotados con deduplicación SHA-256 al vuelo; exige aritmética exacta <code>BigDecimal</code> / <code>DECIMAL(19,4)</code> (rechazando >4 decimales) y consistencia UTC entre JPA y JDBC.</li>
+            <li><strong>Alcance entre lotes y auditoría:</strong> gestiona desfases de liquidación (T+1), asientos diferidos, registros tardíos y reglas históricas de anomalías (duplicados temporales en 30 segundos entre fuentes, umbrales corporativos y operaciones fuera de horario).</li>
+            <li><strong>Concurrencia y seguridad:</strong> emplea <em>fencing tokens</em> optimistas (<code>attempt_no</code>), purga en transacciones acotadas, recuperación por <em>heartbeat</em>, errores RFC-7807 y filtro <code>X-API-Key</code> en tiempo constante.</li>
+            <li><strong>Pruebas y migraciones:</strong> 9 migraciones versionadas con Flyway (<code>V1</code>–<code>V9</code>) y 244 pruebas automatizadas (209 unitarias/web + 35 de integración contra SQL Server 2022 real con Testcontainers).</li>
+          </ul>
+ 
+          <p>
+            🔗 <a href="https://github.com/Zraght/enterprise-batch-reconciliation" target="_blank" rel="noopener noreferrer">Ver Repositorio en GitHub</a>
           </p>
         </li>
       </ul>
@@ -728,9 +776,9 @@
  
     <!-- FORMACIÓN ACADÉMICA Y CERTIFICACIONES -->
     <section id="formacion-en" class="fade-in" role="region" aria-labelledby="formacion-en-title">
-      <h2 id="formacion-en-title">🔹 Academic Background, Distinctions & Certifications</h2>
+      <h2 id="formacion-en-title">🔹 Academic Background, Distinctions &amp; Certifications</h2>
  
-      <h3>🏆 Scholarships & Distinctions:</h3>
+      <h3>🏆 Scholarships &amp; Distinctions:</h3>
       <ul>
         <li>
           <strong>2026</strong><br>
@@ -742,7 +790,7 @@
         </li>
         <li>
           <strong>2026</strong><br>
-          <strong>High Potential Scholarship (Academic Excellence & Leadership Program)</strong><br>
+          <strong>High Potential Scholarship (Academic Excellence &amp; Leadership Program)</strong><br>
           <em>UTP – Technological University of Peru</em>
           <ul>
             <li>Merit-based recognition awarded to students demonstrating strong academic performance, leadership, and professional projection.</li>
@@ -784,6 +832,45 @@
  
       <h3>🛠 Technical Certifications:</h3>
       <ul>
+        <li>
+          <strong><!-- Month Year --></strong><br>
+          <strong>Google Cybersecurity Professional Certificate</strong><br>
+          <em>Google Career Certificates</em>
+          <p class="course-list-intro"><strong>Key skills &amp; topics:</strong></p>
+          <ul>
+            <li>Network architecture, protocols, system hardening, and intrusion detection/prevention (IDS/IPS)</li>
+            <li>Threat modeling, vulnerability assessments, and incident response</li>
+            <li>Security event monitoring with SIEM tools</li>
+            <li>Security automation and log querying using Python, Linux, and SQL</li>
+          </ul>
+          🔗 <a href="" target="_blank" rel="noopener noreferrer">View Certificate Credential</a>
+        </li>
+        <li>
+          <strong><!-- Month Year --></strong><br>
+          <strong>IBM Cybersecurity Analyst Professional Certificate</strong><br>
+          <em>IBM</em>
+          <p class="course-list-intro"><strong>Key skills &amp; topics:</strong></p>
+          <ul>
+            <li>Digital forensics, malware protection, and penetration testing</li>
+            <li>Cyber threat hunting, threat intelligence, and email/database security</li>
+            <li>Identity and Access Management (IAM) and Governance, Risk &amp; Compliance (GRC)</li>
+            <li>Generative AI workflows for SOC productivity and CompTIA Security+ alignment</li>
+          </ul>
+          🔗 <a href="" target="_blank" rel="noopener noreferrer">View Certificate Credential</a>
+        </li>
+        <li>
+          <strong><!-- Month Year --></strong><br>
+          <strong>Microsoft Cybersecurity Analyst Professional Certificate</strong><br>
+          <em>Microsoft</em>
+          <p class="course-list-intro"><strong>Key skills &amp; topics:</strong></p>
+          <ul>
+            <li>Cloud security architecture and threat mitigation in Microsoft Azure</li>
+            <li>Identity, authentication, and access control with Azure Active Directory (Entra ID)</li>
+            <li>Adversary tactics mapping using the MITRE ATT&amp;CK framework</li>
+            <li>Cryptography, encryption, and regulatory compliance (SC-900 alignment)</li>
+          </ul>
+          🔗 <a href="" target="_blank" rel="noopener noreferrer">View Certificate Credential</a>
+        </li>
         <li>
           <strong>2026 – January</strong><br>
           <strong>Python for Everybody - Specialization Certificate</strong><br>
@@ -879,6 +966,45 @@
       <h3>🛠 Certificaciones Técnicas:</h3>
       <ul>
         <li>
+          <strong><!-- Mes Año --></strong><br>
+          <strong>Certificado Profesional de Ciberseguridad de Google</strong><br>
+          <em>Google Career Certificates</em>
+          <p class="course-list-intro"><strong>Temas y habilidades clave:</strong></p>
+          <ul>
+            <li>Arquitectura y protocolos de red, endurecimiento de sistemas y detección/prevención de intrusiones (IDS/IPS)</li>
+            <li>Modelización de amenazas, evaluación de vulnerabilidades y respuesta a incidentes</li>
+            <li>Monitoreo y gestión de eventos de seguridad mediante herramientas SIEM</li>
+            <li>Automatización de tareas de seguridad y consulta de registros con Python, Linux y SQL</li>
+          </ul>
+          🔗 <a href="" target="_blank" rel="noopener noreferrer">Ver Credencial de Certificado</a>
+        </li>
+        <li>
+          <strong><!-- Mes Año --></strong><br>
+          <strong>Certificado Profesional de Analista de Ciberseguridad de IBM</strong><br>
+          <em>IBM</em>
+          <p class="course-list-intro"><strong>Temas y habilidades clave:</strong></p>
+          <ul>
+            <li>Análisis forense digital, protección contra malware y pruebas de penetración</li>
+            <li>Caza de ciberamenazas (<em>threat hunting</em>), inteligencia de amenazas y seguridad en bases de datos</li>
+            <li>Gestión de identidades y accesos (IAM) y gobernanza, riesgos y cumplimiento (GRC)</li>
+            <li>Uso de IA generativa para productividad en análisis de seguridad (alineado a CompTIA Security+)</li>
+          </ul>
+          🔗 <a href="" target="_blank" rel="noopener noreferrer">Ver Credencial de Certificado</a>
+        </li>
+        <li>
+          <strong><!-- Mes Año --></strong><br>
+          <strong>Certificado Profesional de Analista de Ciberseguridad de Microsoft</strong><br>
+          <em>Microsoft</em>
+          <p class="course-list-intro"><strong>Temas y habilidades clave:</strong></p>
+          <ul>
+            <li>Seguridad en la nube y estrategias de mitigación de amenazas en entornos Microsoft Azure</li>
+            <li>Autenticación y control de identidades con Azure Active Directory (Entra ID)</li>
+            <li>Análisis de tácticas adversarias mediante el marco MITRE ATT&amp;CK</li>
+            <li>Criptografía, cifrado y gestión del cumplimiento normativo (alineado a certificación SC-900)</li>
+          </ul>
+          🔗 <a href="" target="_blank" rel="noopener noreferrer">Ver Credencial de Certificado</a>
+        </li>
+        <li>
           <strong>2026 – Enero</strong><br>
           <strong>Python for Everybody - Certificado de Especialización</strong><br>
           <em>University of Michigan</em>
@@ -957,7 +1083,7 @@
  
     <!-- HABILIDADES BLANDAS -->
     <section id="habilidades-en" class="fade-in" role="region" aria-labelledby="habilidades-en-title">
-      <h2 id="habilidades-en-title">🔹 Soft Skills & Leadership</h2>
+      <h2 id="habilidades-en-title">🔹 Soft Skills &amp; Leadership</h2>
       <div class="soft-skills-grid">
         <div class="skill-item">🧠 <strong>Responsibility</strong></div>
         <div class="skill-item">🗣️ <strong>Effective Communication</strong></div>
